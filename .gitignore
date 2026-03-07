@@ -8,7 +8,6 @@
 Thumbs.db
 
 # Editor directories and files
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -62,3 +61,4 @@ scratch/
 notes/
 TODO.md
 NOTES.md
+config.bat
